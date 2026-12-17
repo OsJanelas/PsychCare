@@ -1,0 +1,14 @@
+:root {
+  --bg-page: #F6F8F6;
+  --bg-surface: #FFFFFF;
+  --bg-soft: #EEF3EF;
+  --text-main: #1F2E2B;
+  --text-muted: #556863;
+  --primary: #2F6F62;
+  --primary-hover: #24574D;
+  --accent: #DCEBE6;
+  --border: #D8E2DE;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
