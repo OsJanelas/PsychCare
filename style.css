@@ -1,3 +1,5 @@
+/* Stylesheet, the graphic part */
+
 :root {
   --bg-page: #f6f8f6;
   --bg-surface: #ffffff;
@@ -492,7 +494,6 @@ footer > div:last-child p {
   font-size: 0.85rem;
 }
 
-/* Responsividade */
 @media (max-width: 640px) {
   header {
     flex-direction: column;
